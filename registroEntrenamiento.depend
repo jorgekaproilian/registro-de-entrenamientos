@@ -1,0 +1,49 @@
+# depslib dependency file v1.0
+1777746648 source:/home/jorge/practicas_cpp_2026/registroEntrenamiento/menu.cpp
+	<iostream>
+	<string>
+	"rlutil.h"
+	"menu.h"
+	"ejercicios.h"
+	"funciones.h"
+
+1777663195 /home/jorge/practicas_cpp_2026/registroEntrenamiento/rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1777667881 /home/jorge/practicas_cpp_2026/registroEntrenamiento/menu.h
+	"ejercicios.h"
+
+1777667655 source:/home/jorge/practicas_cpp_2026/registroEntrenamiento/main.cpp
+	<iostream>
+	<string>
+	"rlutil.h"
+	"menu.h"
+	"ejercicios.h"
+
+1777668469 /home/jorge/practicas_cpp_2026/registroEntrenamiento/ejercicios.h
+
+1777668469 source:/home/jorge/practicas_cpp_2026/registroEntrenamiento/ejercicios.cpp
+	<iostream>
+	<string>
+	"ejercicios.h"
+
+1777692818 source:/home/jorge/practicas_cpp_2026/registroEntrenamiento/funciones.cpp
+	<iostream>
+	<string>
+	"ejercicios.h"
+	"funciones.h"
+
+1777746612 /home/jorge/practicas_cpp_2026/registroEntrenamiento/funciones.h
+	"ejercicios.h"
+
