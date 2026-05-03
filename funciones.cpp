@@ -64,8 +64,41 @@ void mostrarEstadisticas(RegistroEjercicios semana[], int tam)
     dia = diaMayorDuracionEntrenemiento(semana, tam);
     std::cout<<dia<<std::endl;
 
-    ///Tipo de ejercicio más realizado
+///Tipo de ejercicio más realizado
 
+}
+
+void modificarEjercicio(RegistroEjercicios semana[], int tam)
+{
+
+    std::cout<<"MOFIDICAR EJERCICIO"<<std::endl;
+    std::cout << "-------------------" << std::endl<<std::endl;
+
+    int dia; /// se pide el dia a modificar, ya que ese dato es unico, similar a un id.
+    std::cout<<"Ingrese el dia del ejercicio a modificar: ";
+    std::cin>>dia;
+
+    for (int i=0; i<tam; i++)
+    {
+        if (semana[i].dia == dia)
+        {
+
+            std::cout<<"Tipo de ejercicio: ";
+            std::getline(std::cin, semana[i].tipoEjercicio);
+
+            std::cout<<"Duracion (minutos): ";
+            std::cin>>semana[i].duracion;
+
+            std::cout<<"Calorias quemadas: ";
+            std::cin>>semana[i].caloriasQuemadas;
+
+            std::cout << "-------------------" << std::endl;
+        }
+        else
+        {
+            std::cout<<"El dato ingresado es invalido!!!";
+        }
+    }
 }
 
 

@@ -46,7 +46,7 @@ void ejecutarOpcion(int op, RegistroEjercicios semana[], int tam){
 
         case 5:
         rlutil::cls();
-        std::cout<<"Se muestra OPCION 5"<<std::endl;
+        modificarEjercicio(semana, tam);
         break;
 
         case 6:
